@@ -1,0 +1,9 @@
+title: "簗瀬遥法 | Yanase-Haruka-Act"
+description: "日本の出入国管理、在留資格審査厳格化、治安維持に関する法律案および馬喰町駅殺人事件分析"
+lang: ja
+url: "https://haruka20261130.github.io"
+baseurl: "/Yanase-Haruka-Act"
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
